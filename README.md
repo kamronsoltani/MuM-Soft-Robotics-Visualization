@@ -2,7 +2,7 @@
 
 Summer research project, TUHH 2026.
 
-This repository holds the firmware, ROS 2 package, and documentation for an on-robot sensing and visualization platform for the MuM soft continuum robot (soro). The system streams IMU data and servo commands over ROS 2, estimates tip shape from a fused orientation quaternion, and renders a real-time digital twin in RViz. Six tendon servos can be commanded independently from a host PC.
+This repository holds the firmware, ROS 2 package, and documentation for the on-robot sensing and visualization platform for the MuM soft continuum robot (soro). The system streams IMU data and servo commands over ROS 2, estimates tip shape from a fused orientation quaternion, and renders a real-time digital twin in RViz. Six tendon servos can be commanded independently from a host PC.
 
 ## Repository layout
 
@@ -28,6 +28,7 @@ MuM-Soft-Robotics-Visualization/
 
 ## Hardware summary
 
+- (MuM) Soft robotics platform
 - Teensy 4.1 hub
 - 4x LSM6DSV16X IMUs (tip IMU uses on-chip fusion)
 - 6x DS20-style tendon servos on pins 1 through 6
@@ -56,4 +57,4 @@ The lab `ros-hub` stack controls soro with Qualysis motion capture and PyTorch m
 
 ## Author
 
-Kamron Soltani, TUHH Soft Robotics (MuM), summer 2026.
+Kamron Soltani, UC Berkeley, TUHH Soft Robotics (MuM), summer 2026.
