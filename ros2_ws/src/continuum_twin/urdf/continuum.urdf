@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<robot name="continuum_soft_robot">
+  <link name="world"/>
+  <link name="continuum_base">
+    <visual>
+      <origin xyz="0 0 -0.01" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.022" length="0.02"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.35 0.35 0.38 1.0"/>
+      </material>
+    </visual>
+  </link>
+  <joint name="world_to_base" type="fixed">
+    <parent link="world"/>
+    <child link="continuum_base"/>
+  </joint>
+</robot>

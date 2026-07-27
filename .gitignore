@@ -1,0 +1,8 @@
+.pio/
+.vscode/.browse.c_cpp.db*
+__pycache__/
+*.pyc
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+.venv/

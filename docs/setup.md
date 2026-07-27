@@ -11,20 +11,19 @@
 
 The integrated firmware builds IMU streaming and six-channel servo control in one binary.
 
-Repository path (local example):
+Firmware sources are at the repo root:
 
 ```
-Visualization IMU Test/
-  src/main_integrated_microros.cpp
-  platformio_integrated.ini
-  lib/SERVO/
-  lib/IMU/
+src/main_integrated_microros.cpp
+platformio_integrated.ini
+lib/SERVO/
+lib/IMU/
 ```
 
 Build and flash:
 
 ```bash
-cd "Visualization IMU Test"
+cd MuM-Soft-Robotics-Visualization
 pio run -e teensy41_eth --project-conf platformio_integrated.ini --target upload
 ```
 
@@ -62,7 +61,7 @@ Expected topics include `imu_data_1` through `imu_data_4`, `imu_rotation_data_4`
 The `continuum_twin` package holds visualization, shape estimation, and the servo GUI.
 
 ```bash
-cd "Visualization IMU Test/ros2_ws"
+cd MuM-Soft-Robotics-Visualization/ros2_ws
 source /opt/ros/jazzy/setup.bash
 colcon build --packages-select continuum_twin
 source install/setup.bash

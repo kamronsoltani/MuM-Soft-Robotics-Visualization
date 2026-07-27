@@ -6,7 +6,7 @@ Six tendon motors are commanded over ROS 2. Control is open loop: the host sends
 
 ```bash
 source /opt/ros/jazzy/setup.bash
-source "<path-to>/Visualization IMU Test/ros2_ws/install/setup.bash"
+source ros2_ws/install/setup.bash
 ros2 run continuum_twin tuning_gui
 ```
 

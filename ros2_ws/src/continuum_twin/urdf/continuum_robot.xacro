@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="continuum_soft_robot">
+  <xacro:property name="robot_length" value="0.50"/>
+  <xacro:property name="robot_radius" value="0.018"/>
+
+  <link name="world"/>
+  <link name="continuum_base">
+    <visual>
+      <origin xyz="0 0 -0.01" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="${robot_radius * 1.2}" length="0.02"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.35 0.35 0.38 1.0"/>
+      </material>
+    </visual>
+  </link>
+
+  <joint name="world_to_base" type="fixed">
+    <parent link="world"/>
+    <child link="continuum_base"/>
+  </joint>
+
+  <!--
+    Optional CAD body mesh (export STEP -> STL in FreeCAD/Fusion).
+    Place file at: continuum_twin/meshes/robot.stl
+  -->
+  <link name="robot_body_mesh">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://continuum_twin/meshes/robot.stl" scale="1 1 1"/>
+      </geometry>
+      <material name="body">
+        <color rgba="0.75 0.78 0.82 0.45"/>
+      </material>
+    </visual>
+  </link>
+
+  <joint name="base_to_mesh" type="fixed">
+    <parent link="continuum_base"/>
+    <child link="robot_body_mesh"/>
+  </joint>
+
+  <!-- IMU mount frames: edit z values to match CAD measurements (meters, from base). -->
+  <link name="imu_mount_1"/>
+  <link name="imu_mount_2"/>
+  <link name="imu_mount_3"/>
+  <link name="imu_mount_4"/>
+
+  <joint name="base_to_imu_mount_1" type="fixed">
+    <parent link="continuum_base"/>
+    <child link="imu_mount_1"/>
+    <origin xyz="0 0 0.0625" rpy="0 0 0"/>
+  </joint>
+  <joint name="base_to_imu_mount_2" type="fixed">
+    <parent link="continuum_base"/>
+    <child link="imu_mount_2"/>
+    <origin xyz="0 0 0.1875" rpy="0 0 0"/>
+  </joint>
+  <joint name="base_to_imu_mount_3" type="fixed">
+    <parent link="continuum_base"/>
+    <child link="imu_mount_3"/>
+    <origin xyz="0 0 0.3125" rpy="0 0 0"/>
+  </joint>
+  <joint name="base_to_imu_mount_4" type="fixed">
+    <parent link="continuum_base"/>
+    <child link="imu_mount_4"/>
+    <origin xyz="0 0 0.4375" rpy="0 0 0"/>
+  </joint>
+</robot>

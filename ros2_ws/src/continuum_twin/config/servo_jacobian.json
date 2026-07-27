@@ -1,0 +1,17 @@
+{
+  "version": 0,
+  "note": "Placeholder. Run fit_servo_jacobian on a calibration CSV to populate this file.",
+  "inputs": ["du1_us", "du2_us", "du3_us"],
+  "outputs": ["dtilt_x_rad", "dtilt_y_rad", "dkappa", "dphi_rad"],
+  "jacobian": [
+    [0.0, 0.0, 0.0],
+    [0.0, 0.0, 0.0],
+    [0.0, 0.0, 0.0],
+    [0.0, 0.0, 0.0]
+  ],
+  "jacobian_pseudoinverse": [
+    [0.0, 0.0, 0.0, 0.0],
+    [0.0, 0.0, 0.0, 0.0],
+    [0.0, 0.0, 0.0, 0.0]
+  ]
+}

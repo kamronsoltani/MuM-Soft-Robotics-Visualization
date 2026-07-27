@@ -6,7 +6,7 @@ This guide covers the RViz digital twin driven by the tip IMU. No servo commands
 
 ```bash
 source /opt/ros/jazzy/setup.bash
-source "<path-to>/Visualization IMU Test/ros2_ws/install/setup.bash"
+source ros2_ws/install/setup.bash
 ros2 launch continuum_twin twin.launch.py
 ```
 
