@@ -128,14 +128,15 @@ This project was carried out during summer 2026 at the Hamburg University of Tec
 
 **Institutions**
 
-- TUHH Institute of Mechatronics in Mechanical and Marine Engineering (MuM), host lab and soft robotics testbed
-- MuM Soft Robotics group, soro platform access and electronics integration
+- TUHH Institute of Mechanics and Ocean Engineering (MuM), host lab and soft robotics testbed
+- MuM Soft Robotics group, soft robotics platform access and electronics integration
 - University of California, Berkeley, academic home institution and summer research support
 
 **People**
 
 - Malte Grube, supervision, technical guidance, and integration with the MuM and ros-hub control stack
 - MuM lab members, hardware bring-up, tendon routing, and lab infrastructure
+- Marc Andre for the delicious bbq
 
 **Author**
 
