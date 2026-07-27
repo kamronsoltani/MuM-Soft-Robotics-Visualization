@@ -15,7 +15,7 @@ On-robot sensing and visualization for the MuM soft continuum robot (soro): four
 | Firmware (Teensy) | [src/](src/), [lib/](lib/), [platformio.ini](platformio.ini) |
 | ROS 2 package | [ros2_ws/src/continuum_twin/](ros2_ws/src/continuum_twin/) |
 | Future work | [docs/future-work.md](docs/future-work.md) |
-| Acknowledgements | [docs/acknowledgements.md](docs/acknowledgements.md) |
+| Acknowledgements | [below](#acknowledgements) |
 
 ### Documentation
 
@@ -27,7 +27,6 @@ On-robot sensing and visualization for the MuM soft continuum robot (soro): four
 | [docs/tracking.md](docs/tracking.md) | Tip fusion, constant-curvature math, shape pipeline |
 | [docs/servo-control.md](docs/servo-control.md) | PWM mapping, pin table, firmware topics |
 | [docs/future-work.md](docs/future-work.md) | Four-IMU fusion, load cells, current sensing, ros-hub |
-| [docs/acknowledgements.md](docs/acknowledgements.md) | Lab, institutions, and contributors |
 
 ### Source code map
 
@@ -117,14 +116,21 @@ The lab [ros-hub](https://github.com/HippoCampusRobotics) stack controls soro wi
 
 ---
 
-## Author
-
-Kamron Soltani — [UC Berkeley](https://www.berkeley.edu), [TUHH MuM Soft Robotics](https://www.tuhh.de/mum), summer 2026.
-
----
-
 ## Acknowledgements
 
-Thank you to the **TUHH MuM Soft Robotics lab**, **UC Berkeley**, and **Malte Grube** for supervision, lab access, and support throughout this project.
+This project was carried out during summer 2026 at the Hamburg University of Technology (TUHH) with support from the University of California, Berkeley.
 
-Full credits: **[docs/acknowledgements.md](docs/acknowledgements.md)**
+**Institutions**
+
+- TUHH Institute of Mechatronics in Mechanical and Marine Engineering (MuM), host lab and soft robotics testbed
+- MuM Soft Robotics group, soro platform access and electronics integration
+- University of California, Berkeley, academic home institution and summer research support
+
+**People**
+
+- Malte Grube, supervision, technical guidance, and integration with the MuM and ros-hub control stack
+- MuM lab members, hardware bring-up, tendon routing, and lab infrastructure
+
+**Author**
+
+Kamron Soltani — [UC Berkeley](https://www.berkeley.edu), [TUHH MuM Soft Robotics](https://www.tuhh.de/mum), summer 2026.
