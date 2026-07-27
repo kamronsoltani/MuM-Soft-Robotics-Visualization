@@ -4,6 +4,12 @@ Summer research project, TUHH 2026.
 
 On-robot sensing and visualization for the MuM soft continuum robot (soro): four IMUs, six tendon servos, micro-ROS on a Teensy 4.1, and a ROS 2 Jazzy digital twin in RViz. This repository contains the **firmware**, **ROS 2 package**, and **documentation** in one place.
 
+## Demo: Physical Robot and RViz Twin
+
+![Side-by-side tracking demo](media/twin.gif)
+
+Left: physical robot. Right: RViz digital twin driven by IMU tracking.
+
 ---
 
 ## Navigation
