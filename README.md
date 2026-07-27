@@ -2,7 +2,7 @@
 
 Summer research project, TUHH 2026.
 
-This repository documents an on-robot sensing and visualization platform for the MuM soft continuum robot (soro). The system streams IMU data and servo commands over ROS 2, estimates tip shape from a fused orientation quaternion, and renders a real-time digital twin in RViz. Six tendon servos can be commanded independently from a host PC.
+This repository documents the sensing and visualization platform for the MuM soft continuum robot (soro). The system streams IMU data and servo commands over ROS 2, estimates tip shape from a fused orientation quaternion, and renders a real-time digital twin in RViz. Six tendon servos can be commanded independently from a host PC.
 
 The implementation firmware and ROS 2 package live in a separate PlatformIO workspace (`Visualization IMU Test`). This repo is the standalone write-up for the research period.
 
@@ -37,7 +37,7 @@ source "<path-to>/Visualization IMU Test/ros2_ws/install/setup.bash"
 ros2 launch continuum_twin twin.launch.py
 ```
 
-Hold the robot straight for about three seconds at startup so the tip IMU can calibrate.
+Hold the robot straight for about three seconds at startup so the tip IMU can calibrate. (see note)
 
 ## Relation to ros-hub
 
