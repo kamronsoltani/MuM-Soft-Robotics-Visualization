@@ -1,2 +1,48 @@
-# MuM-Soft-Robotics-Visualization
-A digital twin of the MuM digital twin soft robot using Ros2. TUHH, 2026
+# MuM Soft Robotics Visualization
+
+Summer research project, TUHH 2026.
+
+This repository documents an on-robot sensing and visualization platform for the MuM soft continuum robot (soro). The system streams IMU data and servo commands over ROS 2, estimates tip shape from a fused orientation quaternion, and renders a real-time digital twin in RViz. Six tendon servos can be commanded independently from a host PC.
+
+The implementation firmware and ROS 2 package live in a separate PlatformIO workspace (`Visualization IMU Test`). This repo is the standalone write-up for the research period.
+
+## Contents
+
+| Document | Description |
+|----------|-------------|
+| [docs/setup.md](docs/setup.md) | Firmware, micro-ROS agent, ROS workspace build |
+| [docs/running-visualization.md](docs/running-visualization.md) | Launch RViz twin, IMU calibration |
+| [docs/running-servo-control.md](docs/running-servo-control.md) | Six-motor GUI and topic commands |
+| [docs/tracking.md](docs/tracking.md) | Sensor fusion, shape math, visualization pipeline |
+| [docs/servo-control.md](docs/servo-control.md) | Actuator mapping, firmware topics, zero files |
+| [docs/future-work.md](docs/future-work.md) | Planned extensions and lab integration |
+
+## Hardware summary
+
+- Teensy 4.1 hub
+- 4x LSM6DSV16X IMUs (tip IMU uses on-chip fusion)
+- 6x DS20-style tendon servos on pins 1 through 6
+- USB serial link to host running ROS 2 Jazzy
+
+## Quick start
+
+```bash
+# Terminal 1: micro-ROS agent (after Teensy is plugged in, replug once agent is running)
+sudo docker run -it --rm -v /dev:/dev -v /dev/shm:/dev/shm --privileged \
+  microros/micro-ros-agent:jazzy serial --dev /dev/ttyACM0 -v6
+
+# Terminal 2: visualization
+source /opt/ros/jazzy/setup.bash
+source "<path-to>/Visualization IMU Test/ros2_ws/install/setup.bash"
+ros2 launch continuum_twin twin.launch.py
+```
+
+Hold the robot straight for about three seconds at startup so the tip IMU can calibrate.
+
+## Relation to ros-hub
+
+The lab `ros-hub` stack controls soro with Qualysis motion capture and PyTorch models on the combined UR10e + soft robot system. This project is complementary: it provides IMU-based shape tracking and a direct servo bus without mocap or learned controllers. See [docs/future-work.md](docs/future-work.md) for how the two may be combined later.
+
+## Author
+
+Kamron Soltani, TUHH Soft Robotics (MuM), summer 2026.
