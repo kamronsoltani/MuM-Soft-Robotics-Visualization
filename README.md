@@ -19,6 +19,7 @@ The implementation firmware and ROS 2 package live in a separate PlatformIO work
 
 ## Hardware summary
 
+- (MuM) Soft robotics platform
 - Teensy 4.1 hub
 - 4x LSM6DSV16X IMUs (tip IMU uses on-chip fusion)
 - 6x DS20-style tendon servos on pins 1 through 6
@@ -45,4 +46,4 @@ The lab `ros-hub` stack controls soro with Qualysis motion capture and PyTorch m
 
 ## Author
 
-Kamron Soltani, TUHH Soft Robotics (MuM), summer 2026.
+Kamron Soltani, UC Berkeley, TUHH Soft Robotics (MuM), summer 2026.
