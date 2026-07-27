@@ -20,18 +20,27 @@ lib/SERVO/
 lib/IMU/
 ```
 
-Build and flash:
+Build and flash (from repo root):
 
 ```bash
 cd MuM-Soft-Robotics-Visualization
-pio run -e teensy41_eth --project-conf platformio_integrated.ini --target upload
+pio run -e teensy41_eth --target upload
+```
+
+The project includes `include/microros_clock_stub.h`. On the first firmware build, PlatformIO applies `scripts/patch_microros.py` so the micro-ROS cross-build can compile on Linux.
+
+If micro-ROS fails with `clock_gettime`, delete `.pio` and rebuild:
+
+```bash
+rm -rf .pio
+pio run -e teensy41_eth --target upload
 ```
 
 After changing `continuum.meta` (micro-ROS memory limits), do a clean build:
 
 ```bash
 pio run -e teensy41_eth --project-conf platformio_integrated.ini -t clean
-pio run -e teensy41_eth --project-conf platformio_integrated.ini --target upload
+pio run -e teensy41_eth --target upload
 ```
 
 ### Boot behavior
